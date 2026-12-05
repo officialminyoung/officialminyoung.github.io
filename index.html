@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Your Name</title>
+  
+  <!-- 진지하고 차분한 분위기의 영문/국문 웹폰트 로드 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= 상단 고정 내비게이션 (Direction Buttons) ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo">Your Name</a>
+
+      <!-- 모바일·태블릿용 햄버거 메뉴 버튼 -->
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- 상단 섹션 이동 버튼 목록 (새 섹션 추가 시 아래에 <li> 한 줄만 추가하세요) -->
+      <nav class="site-nav" id="site-nav">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#work" class="nav-link">Work</a></li>
+          <!-- 새 섹션 추가 예시:
+          <li><a href="#certificates" class="nav-link">Certificates</a></li>
+          -->
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= 메인 콘텐츠 (Drag-down 수직 스크롤 구조) ================= -->
+  <main>
+
+    <!-- 1. HOME 섹션 -->
+    <section id="home" class="section hero-section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">CURRICULUM VITAE &amp; PORTFOLIO</p>
+          <h1 class="hero-title">Your Name</h1>
+          <p class="hero-subtitle">M.Sc. Candidate / Researcher · Seoul &amp; Munich</p>
+          <p class="hero-description">
+            차분하고 깊이 있는 탐구를 바탕으로 문제를 해결합니다. 
+            이곳에 본인의 핵심 연구 분야, 직무 전문성, 또는 연구 철학을 2~3문장으로 간결하게 작성해 주세요.
+          </p>
+
+          <div class="hero-actions">
+            <!-- assets/docs/cv.pdf 파일을 넣으면 바로 다운로드/열람됩니다 -->
+            <a href="assets/docs/cv.pdf" target="_blank" rel="noopener" class="btn btn-primary">
+              Download CV (PDF)
+            </a>
+            <a href="#work" class="btn btn-secondary">Explore Work</a>
+          </div>
+
+          <div class="hero-links">
+            <a href="mailto:your.email@example.com">Email</a>
+            <span class="divider">·</span>
+            <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>
+            <span class="divider">·</span>
+            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+
+        <!-- 프로필 사진 영역: assets/images/profile.jpg 저장 후 src 경로를 교체하세요 -->
+        <div class="hero-media">
+          <div class="profile-frame">
+            <img 
+              src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='480' viewBox='0 0 400 480'><rect width='400' height='480' fill='%23E6E9ED'/><text x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='16' fill='%2364707D'>assets/images/profile.jpg</text></svg>" 
+              alt="Profile Photo" 
+              class="profile-img"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- 아래 섹션으로 유도하는 스크롤 버튼 -->
+      <a href="#about" class="scroll-down-indicator" aria-label="Scroll to About section">
+        <span>Scroll Down</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M19 12l-7 7-7-7"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- 2. ABOUT 섹션 -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-number">01</span>
+          <h2 class="section-title">About</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- 좌측: 상세 소개 및 주요 경력 요약 -->
+          <div class="about-bio">
+            <h3>Background &amp; Focus</h3>
+            <p>
+              학업 배경, 연구 관심사, 인턴십 및 실무 경험을 서술하는 영역입니다. 
+              방문자가 본인의 전문성과 강점을 명확히 이해할 수 있도록 핵심 키워드 중심으로 정리해 보세요.
+            </p>
+            <p>
+              필요에 따라 단락을 추가하거나, 아래의 학력 및 자격증 목록을 자유롭게 확장할 수 있습니다.
+            </p>
+
+            <!-- 자격증 / 수료증 링크 영역 (assets/certificates/ 폴더 활용) -->
+            <div class="credential-box">
+              <h4>Certifications &amp; Credentials</h4>
+              <ul class="credential-list">
+                <li>
+                  <span>자격증 또는 수료증 명칭 (예: Laboratory Safety &amp; GMP Training)</span>
+                  <a href="assets/certificates/cert-01.jpg" target="_blank" rel="noopener" class="text-link">View Certificate ↗</a>
+                </li>
+                <li>
+                  <span>어학 성적 또는 전문 교육 수료 내역 (예: IELTS / Goethe-Zertifikat)</span>
+                  <a href="assets/certificates/cert-02.pdf" target="_blank" rel="noopener" class="text-link">View Document ↗</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 우측: 학력 및 핵심 역량 -->
+          <div class="about-details">
+            <div class="detail-card">
+              <h3>Education</h3>
+              <ul class="timeline-list">
+                <li>
+                  <span class="period">2026 – Present</span>
+                  <strong>M.Sc. in Major / Field</strong>
+                  <p>University Name, City</p>
+                </li>
+                <li>
+                  <span class="period">2022 – 2026</span>
+                  <strong>B.Sc. in Major / Field</strong>
+                  <p>University Name, City · Thesis: Title of Your Thesis</p>
+                </li>
+              </ul>
+            </div>
+
+            <div class="detail-card">
+              <h3>Core Competencies</h3>
+              <div class="tag-group">
+                <span class="tag">Research &amp; Data Analysis</span>
+                <span class="tag">Experimental Design</span>
+                <span class="tag">Technical Writing</span>
+                <span class="tag">Python / R</span>
+                <span class="tag">Project Management</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WORK 섹션 -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-number">02</span>
+          <h2 class="section-title">Work</h2>
+        </div>
+
+        <div class="work-grid">
+          <!-- 프로젝트 카드 1 -->
+          <article class="work-card">
+            <div class="work-meta">
+              <span class="work-category">Research Project</span>
+              <span class="work-year">2026</span>
+            </div>
+            <h3 class="work-title">Project or Research Title One</h3>
+            <p class="work-summary">
+              프로젝트의 목적, 사용한 방법론, 그리고 도출한 핵심 결과를 2~3줄로 요약합니다. 
+              수치나 구체적인 산출물을 포함하면 신뢰도가 높아집니다.
+            </p>
+            <div class="work-tags">
+              <span>Methodology A</span>
+              <span>Analysis B</span>
+            </div>
+            <div class="work-links">
+              <a href="#" target="_blank" rel="noopener" class="text-link">Read Report / Repository ↗</a>
+            </div>
+          </article>
+
+          <!-- 프로젝트 카드 2 -->
+          <article class="work-card">
+            <div class="work-meta">
+              <span class="work-category">Internship / Industry</span>
+              <span class="work-year">2025</span>
+            </div>
+            <h3 class="work-title">Project or Internship Title Two</h3>
+            <p class="work-summary">
+              인턴십 또는 협업 프로젝트에서 맡았던 역할과 해결한 과제를 간결하게 정리합니다.
+            </p>
+            <div class="work-tags">
+              <span>Process Design</span>
+              <span>Quality Control</span>
+            </div>
+            <div class="work-links">
+              <a href="#" target="_blank" rel="noopener" class="text-link">View Details ↗</a>
+            </div>
+          </article>
+
+          <!-- 프로젝트 카드 3 -->
+          <article class="work-card">
+            <div class="work-meta">
+              <span class="work-category">Publication / Thesis</span>
+              <span class="work-year">2025</span>
+            </div>
+            <h3 class="work-title">Academic Thesis or Case Study</h3>
+            <p class="work-summary">
+              졸업 논문이나 학술 포스터 발표 내용을 소개합니다. 필요시 assets/works/ 폴더의 PDF나 이미지를 연결할 수 있습니다.
+            </p>
+            <div class="work-tags">
+              <span>Literature Review</span>
+              <span>Data Visualization</span>
+            </div>
+            <div class="work-links">
+              <a href="assets/works/thesis-poster.pdf" target="_blank" rel="noopener" class="text-link">View Poster (PDF) ↗</a>
+            </div>
+          </article>
+
+          <!-- 새 작업물 추가 시 위의 <article class="work-card">...</article> 블록을 복사해 붙여넣으세요 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- [새 섹션 추가 가이드]
+    나중에 섹션을 늘리고 싶을 때는 아래 구조를 복사해 붙여넣고, 상단 <nav>에도 링크를 추가하세요.
+    <section id="certificates" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-number">03</span>
+          <h2 class="section-title">Certificates</h2>
+        </div>
+        <p>여기에 새로운 섹션 내용을 작성합니다.</p>
+      </div>
+    </section>
+    -->
+
+  </main>
+
+  <!-- ================= 하단 푸터 ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Your Name. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="mailto:your.email@example.com">your.email@example.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= 반응형 메뉴 및 스크롤 위치 감지 스크립트 ================= -->
+  <script>
+    // 연도 자동 업데이트
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // 모바일·태블릿 햄버거 메뉴 토글
+    const menuToggle = document.querySelector('.menu-toggle');
+    const siteNav = document.querySelector('.site-nav');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    menuToggle.addEventListener('click', () => {
+      const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', !isExpanded);
+      siteNav.classList.toggle('open');
+    });
+
+    // 모바일에서 메뉴 클릭 시 드롭다운 자동 닫기
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        siteNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // 스크롤 시 현재 섹션에 맞춰 상단 버튼 자동 활성화 (새 섹션 추가 시에도 자동 작동)
+    const sections = document.querySelectorAll('section[id]');
+    const observerOptions = {
+      root: null,
+      rootMargin: '-35% 0px -55% 0px',
+      threshold: 0
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('id');
+          navLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+          });
+        }
+      });
+    }, observerOptions);
+
+    sections.forEach(section => observer.observe(section));
+  </script>
+</body>
+</html>
