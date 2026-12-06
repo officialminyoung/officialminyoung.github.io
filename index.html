@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio | Your Name</title>
+  <title>Minyoung Kim's Portfolio</title>
   
   <!-- 진지하고 차분한 분위기의 영문/국문 웹폰트 로드 -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -18,7 +18,7 @@
   <!-- ================= 상단 고정 내비게이션 (Direction Buttons) ================= -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#home" class="brand-logo">Your Name</a>
+      <a href="#home" class="brand-logo">Minyoung Kim</a>
 
       <!-- 모바일·태블릿용 햄버거 메뉴 버튼 -->
       <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
@@ -49,11 +49,10 @@
       <div class="container hero-grid">
         <div class="hero-text">
           <p class="eyebrow">CURRICULUM VITAE &amp; PORTFOLIO</p>
-          <h1 class="hero-title">Your Name</h1>
-          <p class="hero-subtitle">M.Sc. Candidate / Researcher · Seoul &amp; Munich</p>
+          <h1 class="hero-title">Minyoung Kim</h1>
+          <p class="hero-subtitle">Master's Student in Technical University of Munich / Researcher</p>
           <p class="hero-description">
-            차분하고 깊이 있는 탐구를 바탕으로 문제를 해결합니다. 
-            이곳에 본인의 핵심 연구 분야, 직무 전문성, 또는 연구 철학을 2~3문장으로 간결하게 작성해 주세요.
+            I'm a master's student majoring Biology in Technical University of Munich. My research interest spans on recombinant antibody expression, protein-ligand interaction and epitope engineering.
           </p>
 
           <div class="hero-actions">
@@ -65,19 +64,22 @@
           </div>
 
           <div class="hero-links">
-            <a href="mailto:your.email@example.com">Email</a>
+            <a href="mailto:officialminyoung@gmail.com">Email(Private)</a>
             <span class="divider">·</span>
-            <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>
+            <a href="mailto:kim.min.young@tum.de">Email(TUM)</a>
             <span class="divider">·</span>
-            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/officialminyoung" target="_blank" rel="noopener">GitHub</a>
+            <span class="divider">·</span>
+            <a href="https://www.linkedin.com/in/minyoung-kim-b3ba85371" target="_blank" rel="noopener">LinkedIn</a>
           </div>
         </div>
 
         <!-- 프로필 사진 영역: assets/images/profile.jpg 저장 후 src 경로를 교체하세요 -->
+        <!-- 원래 src 부분 코드: src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='480' viewBox='0 0 400 480'><rect width='400' height='480' fill='%23E6E9ED'/><text x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='16' fill='%2364707D'>assets/images/profile.jpg</text></svg>"-->
         <div class="hero-media">
           <div class="profile-frame">
-            <img 
-              src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='480' viewBox='0 0 400 480'><rect width='400' height='480' fill='%23E6E9ED'/><text x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='16' fill='%2364707D'>assets/images/profile.jpg</text></svg>" 
+            <img
+              src="assets/images/profile.jpg"
               alt="Profile Photo" 
               class="profile-img"
             />
@@ -94,7 +96,7 @@
       </a>
     </section>
 
-    <!-- 2. ABOUT 섹션 -->
+    <!-- 2. ABOUT 섹션 (Education & Language 가로형 줄글 레이아웃) -->
     <section id="about" class="section section-alt">
       <div class="container">
         <div class="section-header">
@@ -102,68 +104,97 @@
           <h2 class="section-title">About</h2>
         </div>
 
-        <div class="about-grid">
-          <!-- 좌측: 상세 소개 및 주요 경력 요약 -->
-          <div class="about-bio">
-            <h3>Background &amp; Focus</h3>
-            <p>
-              학업 배경, 연구 관심사, 인턴십 및 실무 경험을 서술하는 영역입니다. 
-              방문자가 본인의 전문성과 강점을 명확히 이해할 수 있도록 핵심 키워드 중심으로 정리해 보세요.
-            </p>
-            <p>
-              필요에 따라 단락을 추가하거나, 아래의 학력 및 자격증 목록을 자유롭게 확장할 수 있습니다.
-            </p>
-
-            <!-- 자격증 / 수료증 링크 영역 (assets/certificates/ 폴더 활용) -->
-            <div class="credential-box">
-              <h4>Certifications &amp; Credentials</h4>
-              <ul class="credential-list">
-                <li>
-                  <span>자격증 또는 수료증 명칭 (예: Laboratory Safety &amp; GMP Training)</span>
-                  <a href="assets/certificates/cert-01.jpg" target="_blank" rel="noopener" class="text-link">View Certificate ↗</a>
-                </li>
-                <li>
-                  <span>어학 성적 또는 전문 교육 수료 내역 (예: IELTS / Goethe-Zertifikat)</span>
-                  <a href="assets/certificates/cert-02.pdf" target="_blank" rel="noopener" class="text-link">View Document ↗</a>
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- 우측: 학력 및 핵심 역량 -->
-          <div class="about-details">
-            <div class="detail-card">
-              <h3>Education</h3>
-              <ul class="timeline-list">
-                <li>
-                  <span class="period">2026 – Present</span>
-                  <strong>M.Sc. in Major / Field</strong>
-                  <p>University Name, City</p>
-                </li>
-                <li>
-                  <span class="period">2022 – 2026</span>
-                  <strong>B.Sc. in Major / Field</strong>
-                  <p>University Name, City · Thesis: Title of Your Thesis</p>
-                </li>
-              </ul>
+        <!-- 2-1. Education 파트 -->
+        <div class="about-block">
+          <h3 class="subsection-title">Education</h3>
+          <div class="edu-list">
+            <div class="edu-row">
+              <div class="edu-period">2026 – Present</div>
+              <div class="edu-content">
+                <h4>M.Sc. in Major Biology | Specialization in biochemistry/cell biology, medical biology, microbiology</h4>
+                <p class="edu-universityname">Technische Universität München</p>
+                <p class="edu-institution">München, Germany</p>
+                <!--<p class="edu-prose">
+                  석사 과정에서의 주요 연구 트랙, 핵심 이수 과목 및 관심 연구 주제를 가로로 긴 줄글 형식으로 자연스럽게 서술합니다.
+                </p>-->
+              </div>
             </div>
 
-            <div class="detail-card">
-              <h3>Core Competencies</h3>
-              <div class="tag-group">
-                <span class="tag">Research &amp; Data Analysis</span>
-                <span class="tag">Experimental Design</span>
-                <span class="tag">Technical Writing</span>
-                <span class="tag">Python / R</span>
-                <span class="tag">Project Management</span>
+            <div class="edu-row">
+              <div class="edu-period">2020 – 2026</div>
+              <div class="edu-content">
+                <h4>B.Sc. in Major Molecular Biotechnology</h4>
+                <p class="edu-universityname">Universiteit Gent</p>
+                <p class="edu-institution">Incheon, Republic of Korea & Gent, Belgium</p>
+                <p class="edu-prose">
+                  Thesis: Impact of Simulated Gastrointestinal Digestion on the Antioxidant Activity of Clam-Derived Peptides (Supervised by Prof. Dr. Mahta Mirzaei)
+                </p>
+                <p class="edu-prose">Graduated with Cum Laude</p>
               </div>
             </div>
           </div>
         </div>
+
+        <!-- 2-2. Language 파트 (동그라미 5개 만점 숙련도 표시) -->
+        <div class="about-block">
+          <h3 class="subsection-title">Language</h3>
+          <div class="lang-list">
+
+            <!-- 한국어: 5 / 5 -->
+            <div class="lang-row">
+              <div class="lang-name">Korean</div>
+              <div class="lang-desc">Native proficiency</div>
+              <div class="fluency-meter" aria-label="Korean fluency 5 out of 5">
+                <div class="fluency-dots">
+                  <span class="dot full"></span>
+                  <span class="dot full"></span>
+                  <span class="dot full"></span>
+                  <span class="dot full"></span>
+                  <span class="dot full"></span>
+                </div>
+                <span class="fluency-score">5 / 5</span>
+              </div>
+            </div>
+
+            <!-- 영어: 4.5 / 5 -->
+            <div class="lang-row">
+              <div class="lang-name">English</div>
+              <div class="lang-desc">Professional &amp; academic proficiency</div>
+              <div class="fluency-meter" aria-label="English fluency 4.5 out of 5">
+                <div class="fluency-dots">
+                  <span class="dot full"></span>
+                  <span class="dot full"></span>
+                  <span class="dot full"></span>
+                  <span class="dot full"></span>
+                  <span class="dot half"></span>
+                </div>
+                <span class="fluency-score">4.5 / 5</span>
+              </div>
+            </div>
+
+            <!-- 독일어: 1 / 5 -->
+            <div class="lang-row">
+              <div class="lang-name">German</div>
+              <div class="lang-desc">Elementary proficiency</div>
+              <div class="fluency-meter" aria-label="German fluency 1 out of 5">
+                <div class="fluency-dots">
+                  <span class="dot full"></span>
+                  <span class="dot empty"></span>
+                  <span class="dot empty"></span>
+                  <span class="dot empty"></span>
+                  <span class="dot empty"></span>
+                </div>
+                <span class="fluency-score">1 / 5</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
       </div>
     </section>
 
-    <!-- 3. WORK 섹션 -->
+    <!-- 3. WORK 섹션 (경험 간 구분이 명확한 가로형 줄글 레이아웃) -->
     <section id="work" class="section">
       <div class="container">
         <div class="section-header">
@@ -171,69 +202,140 @@
           <h2 class="section-title">Work</h2>
         </div>
 
-        <div class="work-grid">
-          <!-- 프로젝트 카드 1 -->
-          <article class="work-card">
-            <div class="work-meta">
-              <span class="work-category">Research Project</span>
-              <span class="work-year">2026</span>
+        <div class="work-list">
+
+          <!-- 경험 항목 -->
+          <article class="work-item">
+            <div class="work-aside">
+              <span class="work-period">2026.02 - 2026.06</span>
+              <span class="work-type">Bachelor's Thesis</span>
+              <span class="work-org">Ghent University (Global Campus) / Center for Food Biotechnology and Microbiology</span>
             </div>
-            <h3 class="work-title">Project or Research Title One</h3>
-            <p class="work-summary">
-              프로젝트의 목적, 사용한 방법론, 그리고 도출한 핵심 결과를 2~3줄로 요약합니다. 
-              수치나 구체적인 산출물을 포함하면 신뢰도가 높아집니다.
-            </p>
-            <div class="work-tags">
-              <span>Methodology A</span>
-              <span>Analysis B</span>
-            </div>
-            <div class="work-links">
-              <a href="#" target="_blank" rel="noopener" class="text-link">Read Report / Repository ↗</a>
+            <div class="work-body">
+              <h3 class="work-title">Impact of Simulated Gastrointestinal Digestion on the Antioxidant Activity of Clam-Derived Peptides</h3>
+              <p class="work-prose">
+                Evaluated the antioxidant potency and digestive stability of synthetic clam-derived peptides by integrating <em>in silico</em> bioactivity/safety screening with <em>in vitro</em> DPPH and ABTS radical scavenging assays before and after standardized INFOGEST gastrointestinal digestion, demonstrating that enzymatic hydrolysis significantly enhances the radical scavenging activity of lead peptide.
+              </p>
+              <div class="work-footer-line">
+                <span class="work-keywords">Bachelor's Thesis · Gastrointestinal Antioxidant Activity · ABTS · DPPH</span>
+                <a href="works/work06.html" class="text-link">View Report ↗</a>
+              </div>
             </div>
           </article>
 
-          <!-- 프로젝트 카드 2 -->
-          <article class="work-card">
-            <div class="work-meta">
-              <span class="work-category">Internship / Industry</span>
-              <span class="work-year">2025</span>
+          <!-- 경험 항목 -->
+          <article class="work-item">
+            <div class="work-aside">
+              <span class="work-period">2025.10 - 2025.11</span>
+              <span class="work-type">Full Research Course</span>
+              <span class="work-org">Ghent University</span>
             </div>
-            <h3 class="work-title">Project or Internship Title Two</h3>
-            <p class="work-summary">
-              인턴십 또는 협업 프로젝트에서 맡았던 역할과 해결한 과제를 간결하게 정리합니다.
-            </p>
-            <div class="work-tags">
-              <span>Process Design</span>
-              <span>Quality Control</span>
-            </div>
-            <div class="work-links">
-              <a href="#" target="_blank" rel="noopener" class="text-link">View Details ↗</a>
-            </div>
-          </article>
-
-          <!-- 프로젝트 카드 3 -->
-          <article class="work-card">
-            <div class="work-meta">
-              <span class="work-category">Publication / Thesis</span>
-              <span class="work-year">2025</span>
-            </div>
-            <h3 class="work-title">Academic Thesis or Case Study</h3>
-            <p class="work-summary">
-              졸업 논문이나 학술 포스터 발표 내용을 소개합니다. 필요시 assets/works/ 폴더의 PDF나 이미지를 연결할 수 있습니다.
-            </p>
-            <div class="work-tags">
-              <span>Literature Review</span>
-              <span>Data Visualization</span>
-            </div>
-            <div class="work-links">
-              <a href="assets/works/thesis-poster.pdf" target="_blank" rel="noopener" class="text-link">View Poster (PDF) ↗</a>
+            <div class="work-body">
+              <h3 class="work-title">CRISPR-Cas9 & Tet-On Dissection of ZEB1-Driven EMT in Breast Cancer Cells</h3>
+              <p class="work-prose">
+                Investigated ZEB1-mediated epithelial-to-mesenchymal transition (EMT) in dual-reporter MCF7 breast cancer cells using a doxycycline-inducible Tet-on system and CRISPR-Cas9 knockout, quantifying transcriptional and phenotypic shifts via qRT-PCR and flow cytometry.
+              </p>
+              <div class="work-footer-line">
+                <span class="work-keywords">Wet-lab Research · CRISPR-Cas9 Knockout · qRT-PCR · FACS</span>
+                <a href="works/work05.html" class="text-link">View Report ↗</a>
+              </div>
             </div>
           </article>
 
-          <!-- 새 작업물 추가 시 위의 <article class="work-card">...</article> 블록을 복사해 붙여넣으세요 -->
+          <!-- 경험 항목 -->
+          <article class="work-item">
+            <div class="work-aside">
+              <span class="work-period">2025.10 - 2025.11</span>
+              <span class="work-type">Full Research Course</span>
+              <span class="work-org">Ghent University</span>
+            </div>
+            <div class="work-body">
+              <h3 class="work-title">Affinity Engineering & Yeast Expression of Anti-SARS-CoV-2 Nanobodies</h3>
+              <p class="work-prose">
+                Engineered an affinity-enhanced VHH-72_S56A nanobody variant via QuikChange site-directed mutagenesis, expressed wild-type and mutant constructs in <em>Pichia pastoris</em>, and validated improved SARS-CoV-2 Spike binding via SDS-PAGE and ELISA.
+              </p>
+              <div class="work-footer-line">
+                <span class="work-keywords">Wet-lab Research · Recombinant Nanobody Expression · ELISA · Western Blot</span>
+                <a href="works/work04.html" class="text-link">View Report ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 경험 항목 -->
+          <article class="work-item">
+            <div class="work-aside">
+              <span class="work-period">2025.06 - 2025.07</span>
+              <span class="work-type">Internship</span>
+              <span class="work-org">Ghent University (Global Campus) / Biomedical Research Center</span>
+            </div>
+            <div class="work-body">
+              <h3 class="work-title">Immunodiagnostics Research: Recombinant Nanobody Production against <em>Trypanosoma congolense</em></h3>
+              <p class="work-prose">
+                Expressed and purified recombinant His- and HA-tagged nanobodies (Nb474) in <em>E. coli</em> WK6 strain via IMAC, and validated their diagnostic specificity against <em>Trypanosoma congolense</em> aldolase (TcoALD) using Western Blot and Sandwich ELISA.
+              </p>
+              <div class="work-footer-line">
+                <span class="work-keywords">Wet-lab Research · Recombinant Nanobody Expression · IMAC · ELISA · Western Blot</span>
+                <a href="works/work03.html" class="text-link">View Report ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 경험 항목 -->
+          <article class="work-item">
+            <div class="work-aside">
+              <span class="work-period">2025.03 - 2025.05</span>
+              <span class="work-type">Internship</span>
+              <span class="work-org">Sartorius Korea</span>
+            </div>
+            <div class="work-body">
+              <h3 class="work-title">Bioprocess Design & Economic Feasibility Research Internship of a Monoclonal Antibody (Trastuzumab) Biosimilar</h3>
+              <p class="work-prose">
+                Designed a 2,000 L single-use cGMP manufacturing process (PFD, facility layout, mass balance) for a Trastuzumab monoclonal antibody biosimilar during an industry-mentored Sartorius internship, modeling CAPEX, OPEX, and commercial ROI to validate a +75% first-year return on investment.
+              </p>
+              <div class="work-footer-line">
+                <span class="work-keywords">Monoclonal Antibody · Manufacture System Design · Economic Evaluation</span>
+                <a href="works/work02.html" class="text-link">View Report ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 경험 항목 -->
+          <article class="work-item">
+            <div class="work-aside">
+              <span class="work-period">2023.12</span>
+              <span class="work-type">Awards</span>
+              <span class="work-org">Ministry of National Defense, Republic of Korea</span>
+            </div>
+            <div class="work-body">
+              <h3 class="work-title">Honorable mention on 2023 Military AI Contest (MAICON)</h3>
+              <p class="work-prose">
+                As a team leader of AI hackathon, built a speech-to-text translation system to convert military commanders’ voice commands into text, combining acoustic spectrogram preprocessing, deep noise suppression, and 8-bit LoRA fine-tuning of OpenAI's Whisper-large-v3.
+              </p>
+              <div class="work-footer-line">
+                <span class="work-keywords">Pytorch · AI (Natural Language Processing) · Fine-tuning · Whisper(OpenAI)</span>
+                <a href="works/work01.html" class="text-link">View Report ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 새 경험 추가 시 위의 <article class="work-item">...</article> 블록을 복사해 붙여넣으세요 -->
+
         </div>
       </div>
     </section>
+
+    <!-- [새 섹션 추가 가이드]
+    추후 자격증(Certificates)이나 수상 내역 섹션을 늘리고 싶을 때 아래 구조를 복사해 활용하세요.
+    <section id="certificates" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-number">03</span>
+          <h2 class="section-title">Certificates</h2>
+        </div>
+        <p>여기에 새로운 섹션 내용을 작성합니다.</p>
+      </div>
+    </section>
+    -->
 
     <!-- [새 섹션 추가 가이드]
     나중에 섹션을 늘리고 싶을 때는 아래 구조를 복사해 붙여넣고, 상단 <nav>에도 링크를 추가하세요.
@@ -253,9 +355,12 @@
   <!-- ================= 하단 푸터 ================= -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; <span id="current-year"></span> Your Name. All rights reserved.</p>
+      <p>&copy; <span id="current-year"></span> Minyoung Kim</p>
       <div class="footer-links">
-        <a href="mailto:your.email@example.com">your.email@example.com</a>
+        <span class="divider">Contact:</span>
+        <a href="mailto:officialminyoung@gmail.com">officialminyoung@gmail.com</a>
+        <span class="divider">·</span>
+        <a href="mailto:kim.min.young@tum.de">kim.min.young@tum.de</a>
       </div>
     </div>
   </footer>

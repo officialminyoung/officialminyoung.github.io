@@ -327,192 +327,240 @@ img {
 }
 
 /* ==========================================================================
-   6. ABOUT 섹션
+   6. ABOUT 섹션 (가로형 줄글 레이아웃: Education & Language)
    ========================================================================== */
-.about-grid {
-  display: grid;
-  grid-template-columns: 1.2fr 1fr;
-  gap: 3rem;
-  align-items: start;
+.about-block {
+  margin-bottom: 3.5rem;
 }
 
-.about-bio h3,
-.detail-card h3 {
-  font-family: var(--font-serif);
-  font-size: 1.25rem;
-  font-weight: 600;
-  margin-bottom: 1rem;
-  color: var(--text-primary);
-}
-
-.about-bio p {
-  color: var(--text-secondary);
-  margin-bottom: 1.15rem;
-}
-
-.credential-box {
-  margin-top: 2rem;
-  padding: 1.35rem;
-  background-color: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-}
-
-.credential-box h4 {
-  font-size: 0.95rem;
-  font-weight: 600;
-  margin-bottom: 0.85rem;
-  color: var(--text-primary);
-}
-
-.credential-list li {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
-  padding: 0.6rem 0;
-  border-top: 1px solid var(--border);
-  font-size: 0.9rem;
-  color: var(--text-secondary);
-}
-
-.credential-list li:first-child {
-  border-top: none;
-  padding-top: 0;
-}
-
-.about-details {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-}
-
-.detail-card {
-  background-color: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.5rem;
-}
-
-.timeline-list li {
-  padding-left: 1rem;
-  border-left: 2px solid var(--border);
-  margin-bottom: 1.25rem;
-}
-
-.timeline-list li:last-child {
+.about-block:last-child {
   margin-bottom: 0;
 }
 
-.timeline-list .period {
-  display: block;
-  font-size: 0.8rem;
+.subsection-title {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
   font-weight: 600;
-  color: var(--accent);
-  margin-bottom: 0.15rem;
+  color: var(--text-primary);
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-strong);
 }
 
-.timeline-list strong {
-  display: block;
-  font-size: 0.98rem;
+/* Education 가로형 줄글 리스트 */
+.edu-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.edu-row {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 2rem;
+  padding: 1.4rem 0;
+  border-bottom: 1px solid var(--border);
+  align-items: baseline;
+}
+
+.edu-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.edu-period {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.02em;
+}
+
+.edu-content h4 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.2rem;
+}
+
+.edu-universityname {
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 0.1rem;
+}
+
+.edu-institution {
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 0.45rem;
+}
+
+.edu-prose {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+  /*max-width: 72ch;*/
+}
+
+/* Language 가로형 줄글 + 원형 숙련도 인디케이터 */
+.lang-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.lang-row {
+  display: grid;
+  grid-template-columns: 200px 1fr auto;
+  gap: 2rem;
+  padding: 1.15rem 0;
+  border-bottom: 1px solid var(--border);
+  align-items: center;
+}
+
+.lang-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.lang-name {
+  font-size: 1.02rem;
+  font-weight: 600;
   color: var(--text-primary);
 }
 
-.timeline-list p {
-  font-size: 0.88rem;
+.lang-name span {
+  font-weight: 400;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-left: 0.35rem;
+}
+
+.lang-desc {
+  font-size: 0.93rem;
   color: var(--text-secondary);
 }
 
-.tag-group {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
+.fluency-meter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
 }
 
-.tag {
+.fluency-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  display: inline-block;
+  border: 1.5px solid var(--accent);
+}
+
+.dot.full {
+  background-color: var(--accent);
+}
+
+.dot.half {
+  background: linear-gradient(90deg, var(--accent) 50%, transparent 50%);
+}
+
+.dot.empty {
+  background-color: transparent;
+  border-color: #B8C2CC;
+}
+
+.fluency-score {
   font-size: 0.82rem;
   font-weight: 500;
-  color: var(--text-secondary);
-  background-color: var(--bg-primary);
-  border: 1px solid var(--border);
-  padding: 0.35rem 0.75rem;
-  border-radius: 4px;
+  color: var(--text-muted);
+  min-width: 2.4rem;
+  text-align: right;
 }
 
 /* ==========================================================================
-   7. WORK 섹션
+   7. WORK 섹션 (경험 간 구분이 명확한 가로형 줄글 레이아웃)
    ========================================================================== */
-.work-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 1.75rem;
-}
-
-.work-card {
+.work-list {
   display: flex;
   flex-direction: column;
-  background-color: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.75rem;
-  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
 }
 
-.work-card:hover {
-  transform: translateY(-3px);
-  border-color: #B8C2CC;
-  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.05);
+.work-item {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 2.25rem;
+  padding: 2.35rem 0;
+  border-bottom: 1px solid var(--border-strong);
 }
 
-.work-meta {
+.work-item:first-child {
+  padding-top: 0.5rem;
+}
+
+.work-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.work-aside {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 0.8rem;
-  margin-bottom: 0.75rem;
+  flex-direction: column;
+  gap: 0.3rem;
 }
 
-.work-category {
+.work-period {
+  font-size: 0.9rem;
   font-weight: 600;
   color: var(--accent);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
 }
 
-.work-year {
+.work-type {
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.work-org {
+  font-size: 0.9rem;
   color: var(--text-secondary);
+  margin-top: 0.15rem;
+}
+
+.work-body {
+  max-width: 74ch;
 }
 
 .work-title {
   font-family: var(--font-serif);
-  font-size: 1.22rem;
+  font-size: 1.28rem;
   font-weight: 600;
   line-height: 1.35;
-  margin-bottom: 0.75rem;
   color: var(--text-primary);
+  margin-bottom: 0.7rem;
 }
 
-.work-summary {
-  font-size: 0.93rem;
+.work-prose {
+  font-size: 0.96rem;
   color: var(--text-secondary);
-  margin-bottom: 1.25rem;
-  flex-grow: 1;
+  margin-bottom: 0.95rem;
 }
 
-.work-tags {
+.work-footer-line {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.45rem;
-  margin-bottom: 1.25rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  font-size: 0.86rem;
 }
 
-.work-tags span {
-  font-size: 0.78rem;
-  color: var(--text-secondary);
-  background-color: var(--bg-primary);
-  padding: 0.25rem 0.6rem;
-  border-radius: 4px;
-  border: 1px solid var(--border);
+.work-keywords {
+  color: var(--text-muted);
 }
 
 .text-link {
@@ -546,6 +594,7 @@ img {
 
 .footer-links a:hover {
   color: var(--accent);
+  text-decoration: underline;
 }
 
 /* ==========================================================================
@@ -637,5 +686,182 @@ img {
 
   .work-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   10. 하위 페이지 (Daughter Page / Lab Note) 전용 스타일
+   ========================================================================== */
+.subpage-main {
+  padding: 3rem 0 5.5rem;
+}
+
+.back-link {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  transition: color var(--transition);
+}
+
+.back-link:hover {
+  color: var(--accent);
+}
+
+.note-header {
+  padding-bottom: 2rem;
+  margin-bottom: 2.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.note-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  font-size: 0.85rem;
+  margin-bottom: 0.75rem;
+}
+
+.note-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.85rem, 3.8vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.note-lead {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+}
+
+.note-block {
+  margin-bottom: 3.25rem;
+}
+
+.note-heading {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 1.15rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.note-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding-left: 1.1rem;
+  border-left: 2px solid var(--accent);
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+}
+
+.note-list strong {
+  color: var(--text-primary);
+}
+
+.note-prose p {
+  color: var(--text-secondary);
+  margin-bottom: 1.1rem;
+}
+
+.note-prose strong {
+  color: var(--text-primary);
+}
+
+/* 실험 사진 갤러리 (2열 그리드 -> 모바일 1열 전환) */
+.figure-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.figure-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.figure-card img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  border-bottom: 1px solid var(--border);
+}
+
+.figure-card figcaption {
+  padding: 0.9rem 1.1rem;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.figure-card figcaption strong {
+  color: var(--text-primary);
+}
+
+/* 슬라이드(PPT/PDF) 뷰어 영역 */
+.viewer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.viewer-header .note-heading {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.btn-sm {
+  padding: 0.45rem 0.95rem;
+  font-size: 0.84rem;
+}
+
+.viewer-caption {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.slide-viewer-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 360px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.slide-viewer-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+@media (max-width: 768px) {
+  .subpage-main {
+    padding: 2.25rem 0 4rem;
+  }
+
+  .slide-viewer-frame {
+    aspect-ratio: 4 / 3;
+    min-height: 300px;
   }
 }
