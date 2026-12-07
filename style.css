@@ -667,6 +667,107 @@ img {
   }
 }
 
+/* 스마트폰 전용 (아이패드 768px 이상은 제외하고 767px 이하에서만 1열 가로 분할 적용) */
+@media (max-width: 767px) {
+  .hero-links {
+    flex-wrap: wrap;
+  }
+
+  .subsection-title {
+    border-bottom: 1px solid var(--border);
+  }
+
+  /* About - Education: 기간을 상단에 두고 본문을 전체 너비로 배치 */
+  .edu-row {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+    padding: 1.35rem 0;
+  }
+
+  .edu-period {
+    font-size: 0.85rem;
+  }
+
+  .edu-content h4 {
+    font-size: 1.02rem;
+    line-height: 1.45;
+    margin-bottom: 0.3rem;
+  }
+
+  .edu-prose {
+    font-size: 0.92rem;
+    margin-top: 0.25rem;
+  }
+
+  /* About - Language: 언어명과 숙련도 점수를 윗줄에, 설명을 아랫줄에 배치 */
+  .lang-row {
+    grid-template-columns: 1fr auto;
+    gap: 0.25rem 0.75rem;
+    padding: 1.1rem 0;
+  }
+
+  .lang-name {
+    grid-column: 1;
+  }
+
+  .fluency-meter {
+    grid-column: 2;
+    justify-self: end;
+  }
+
+  .lang-desc {
+    grid-column: 1 / -1;
+    font-size: 0.9rem;
+  }
+
+  /* Work: 좌우 2열 분할을 해제하고 상하 1열 스택 + 가로 구분선으로 정리 */
+  .work-item {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    padding: 1.85rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .work-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .work-aside {
+    gap: 0.2rem;
+  }
+
+  .work-period {
+    font-size: 0.85rem;
+  }
+
+  .work-type {
+    font-size: 0.78rem;
+  }
+
+  .work-org {
+    font-size: 0.88rem;
+    margin-top: 0.1rem;
+  }
+
+  .work-title {
+    font-size: 1.18rem;
+    line-height: 1.38;
+    margin-bottom: 0.55rem;
+  }
+
+  .work-prose {
+    font-size: 0.94rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .work-footer-line {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
+
 /* 스마트폰 세로 모드 (480px 이하) */
 @media (max-width: 480px) {
   .hero-actions {
@@ -676,16 +777,6 @@ img {
 
   .btn {
     width: 100%;
-  }
-
-  .credential-list li {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.35rem;
-  }
-
-  .work-grid {
-    grid-template-columns: 1fr;
   }
 }
 
@@ -850,6 +941,24 @@ img {
 }
 
 .slide-viewer-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.docs-viewer-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  min-height: 360px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.docs-viewer-frame iframe {
   width: 100%;
   height: 100%;
   border: none;
